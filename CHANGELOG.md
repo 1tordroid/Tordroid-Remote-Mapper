@@ -1,0 +1,49 @@
+# Remote Mapper changelog
+
+Newest first. Remote Mapper comes with the releases of
+[Tordroid CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV/releases); each update installs over the one before
+and keeps your buttons.
+
+## 1.0.0-beta.5 (26 December 2026)
+
+**New**
+- A page that tells you about an update and what is new in it, with Update now and Tomorrow. It waits until nothing plays.
+  You see it from the update after this one.
+
+**Better**
+- Mapping files you import are checked more carefully: one that is far too large or damaged is refused.
+- Security and stability improvements.
+
+## 1.0.0-beta.4 (22 December 2026)
+
+**Fixed**
+- Wireless debugging comes back after the TV restarts, when you switched that on. The first time, tick "Always allow on
+  this network" when the TV asks.
+- Updates are found on a TV that only sleeps, and a check that fails is tried again after half an hour.
+- The settings show the mapper as on when it was switched on over ADB.
+- Export and Import no longer crash on Android TV 7.
+
+## 1.0.0-beta.3 (20 December 2026)
+
+**Better**
+- The settings show the names of your apps instead of package names.
+- Smoother updates.
+
+The first version with a release page of its own.
+
+## 1.0.0-beta.2 (20 December 2026)
+
+**Better**
+- When Android wants you to confirm an update, its question now comes up on the TV and one press is enough.
+- The mapper stays switched on after it has updated itself.
+
+## 1.0.0-beta.1 (20 December 2026)
+
+The first version.
+
+- A button on the remote that opens one fixed app can open the app you choose, or a section of an app that offers one.
+  Example: the Xiaomi TV+ button opens Live TV in Droid Stream.
+- Empty at first: nothing changes until you add a mapping. It filters no keys, so holding a volume button keeps working.
+- Export your mappings to a file and import them again.
+- For your own TV: wireless debugging can come back after a restart, only on your home Wi-Fi.
+- It finds its own updates.
