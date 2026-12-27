@@ -52,7 +52,7 @@ It installs on **any Android TV or Google TV with version 7.0 or later**, whatev
 an app: Remote Mapper sees that app come to the front and opens yours. A button that only sends a signal to the TV and
 opens no app cannot be mapped.
 
-We tested it on a Xiaomi TV X Pro 43 (2025) with Google TV 14. Also tested on a 1 GB Android TV emulator. On another TV, tell us the model and which button you mapped,
+We tested it on a Xiaomi TV X Pro 43 (2025) with Google TV 14. It also runs on a 1 GB Android TV emulator. On another TV, tell us the model and which button you mapped,
 in an [issue](https://github.com/1tordroid/Tordroid-Remote-Mapper/issues/new?title=Tested%20on%20%5Bbrand%20and%20model%5D) or on
 Telegram.
 
