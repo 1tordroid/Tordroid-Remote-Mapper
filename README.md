@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tordroid.com/remote-mapper/"><img src="docs/banner.png" width="100%" alt="Tordroid Remote Mapper. Your remote's buttons open the apps you choose. For Android TV and Google TV, 7.0 or later, about 41 KB. On the right, its real settings on a TV."></a>
+  <a href="https://tordroid.com/remote-mapper/"><img src="docs/banner.png" width="100%" alt="Tordroid Remote Mapper. Your remote's buttons open the apps you choose. For Android TV and Google TV, 7.0 or later, about 69 KB. On the right, its real settings on a TV."></a>
 </p>
 
 <p align="center">
