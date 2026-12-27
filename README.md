@@ -21,6 +21,10 @@
 app. Remote Mapper opens the app you chose instead. On our Xiaomi TV, the Xiaomi TV+ button now opens Live TV in Droid
 Stream.
 
+<p align="center">
+  <img src="docs/remote-mapper-wide.png" width="820" alt="Make that button useful: Remote Mapper settings on a TV, with the line Xiaomi TV+ opens Droid Stream: Live TV enlarged">
+</p>
+
 ## What it does
 
 - Map a remote button's app to **any installed app**, or to a **section** of an app that offers one. Example: Xiaomi TV+ button opens Droid Stream's Live TV.
