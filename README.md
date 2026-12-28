@@ -24,8 +24,8 @@
 Look at your TV remote. There is a button on it for an app you never open. **Remote Mapper makes that button open the app you do.**
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-before-dark.webp"><img src="docs/look/m-before-light.webp" width="410" alt="Before: one app, for ever. The button opens the app it came with"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-after-dark.webp"><img src="docs/look/m-after-light.webp" width="410" alt="Now: the app you chose. The button opens Live TV in Droid Stream"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-before-dark.webp"><img src="docs/look/m-before-light.webp" width="400" alt="Before: one app, for ever. The button opens the app it came with"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-after-dark.webp"><img src="docs/look/m-after-light.webp" width="400" alt="Now: the app you chose. The button opens Live TV in Droid Stream"></picture>
 </p>
 
 ## Install
