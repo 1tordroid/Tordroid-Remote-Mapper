@@ -1,5 +1,8 @@
+<p align="center"><a href="https://tordroid.com/remote-mapper/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/w-button-dark.webp"><img src="docs/look/w-button-light.webp" width="100%" alt="The website of Tordroid Remote Mapper: a remote with one yellow button. That button you never use? Give it a better job. The Xiaomi TV+ button now opens Live TV in Droid Stream."></picture></a></p>
+
 <p align="center">
-  <a href="https://tordroid.com/remote-mapper/"><img src="docs/banner.png" width="100%" alt="Tordroid Remote Mapper. Give that button a better job: a remote button opens the app you choose. Android TV and Google TV 7.0 or later, about 69 KB. On the right, its real settings on a TV."></a>
+  <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/btn-download-dark.webp"><img src="docs/look/btn-download-light.webp" width="165" alt="Download"></picture></a>
+  <a href="#install"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/btn-setup-dark.webp"><img src="docs/look/btn-setup-light.webp" width="155" alt="Set it up"></picture></a>
 </p>
 
 <p align="center">
@@ -18,17 +21,32 @@
   <a href="https://t.me/Tordroid_admin">Telegram</a>
 </p>
 
-**That button on your remote you never use? Give it a better job.** Many TV remotes have a button that opens one fixed
-app. Remote Mapper opens the app you chose instead. On our Xiaomi TV, the Xiaomi TV+ button now opens Live TV in Droid
-Stream.
+Look at your TV remote. There is a button on it for an app you never open. **Remote Mapper makes that button open the app you do.**
 
 <p align="center">
-  <img src="docs/remote-mapper-wide.png" width="820" alt="Make that button useful: Remote Mapper settings on a TV, with the line Xiaomi TV+ opens Droid Stream: Live TV enlarged">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-before-dark.webp"><img src="docs/look/m-before-light.webp" width="410" alt="Before: one app, for ever. The button opens the app it came with"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-after-dark.webp"><img src="docs/look/m-after-light.webp" width="410" alt="Now: the app you chose. The button opens Live TV in Droid Stream"></picture>
 </p>
 
-| The button | Before | Now, on our TV |
-|---|---|---|
-| **Xiaomi TV+** | One fixed app | Live TV in Droid Stream |
+## Install
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-set-dark.webp"><img align="right" width="400" src="docs/look/m-set-light.webp" alt="One line per button: the real settings screen on a TV"></picture>
+
+1. **Get** the APK from the [latest release](https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest). It is about 69 KB.
+2. **Install** it on the TV and switch on **Remote Mapper** in the TV's Accessibility settings.
+3. **Add a line:** this button, that app.
+
+That is all. Nothing changes until you add a line, and your lines stay through updates.
+
+<br clear="all">
+
+Needs Android TV 7.0 or newer. Download the APK from this repo's [latest release](https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest) (the file itself ships with the [Tordroid CleanYourTV release](https://github.com/1tordroid/Tordroid-CleanYourTV/releases), so there's one place to get it), sideload it, and turn on **Remote Mapper** in the TV's Accessibility settings.
+
+**Why that switch?** It lets Remote Mapper notice that a button opened an app you mapped, so it can open yours. You turn it
+on once, and it stays on after restarts and updates. It sees only the apps you mapped, reads nothing on the screen and
+sends nothing. If the TV says "Restricted setting", which Android 13 and later can do for apps installed from a file,
+choose **Allow restricted settings** on the app's page in Settings > Apps, or allow it from a computer:
+`adb shell cmd appops set com.tordroid.remotemapper ACCESS_RESTRICTED_SETTINGS allow`.
 
 ## What it does
 
@@ -44,16 +62,6 @@ Stream.
   ```
 
   Then turn it on in Remote Mapper, and tick "Always allow on this network" when the TV asks.
-
-## Install
-
-Needs Android TV 7.0 or newer. Download the APK from this repo's [latest release](https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest) (the file itself ships with the [Tordroid CleanYourTV release](https://github.com/1tordroid/Tordroid-CleanYourTV/releases), so there's one place to get it), sideload it, and turn on **Remote Mapper** in the TV's Accessibility settings.
-
-**Why that switch?** It lets Remote Mapper notice that a button opened an app you mapped, so it can open yours. You turn it
-on once, and it stays on after restarts and updates. It sees only the apps you mapped, reads nothing on the screen and
-sends nothing. If the TV says "Restricted setting", which Android 13 and later can do for apps installed from a file,
-choose **Allow restricted settings** on the app's page in Settings > Apps, or allow it from a computer:
-`adb shell cmd appops set com.tordroid.remotemapper ACCESS_RESTRICTED_SETTINGS allow`.
 
 ## Will it work on my TV?
 
