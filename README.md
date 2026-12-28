@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tordroid.com/remote-mapper/"><img src="docs/banner.png" width="100%" alt="Tordroid Remote Mapper. Your remote's buttons open the apps you choose. For Android TV and Google TV, 7.0 or later, about 69 KB. On the right, its real settings on a TV."></a>
+  <a href="https://tordroid.com/remote-mapper/"><img src="docs/banner.png" width="100%" alt="Tordroid Remote Mapper. Give that button a better job: a remote button opens the app you choose. Android TV and Google TV 7.0 or later, about 69 KB. On the right, its real settings on a TV."></a>
 </p>
 
 <p align="center">
@@ -25,6 +25,10 @@ Stream.
 <p align="center">
   <img src="docs/remote-mapper-wide.png" width="820" alt="Make that button useful: Remote Mapper settings on a TV, with the line Xiaomi TV+ opens Droid Stream: Live TV enlarged">
 </p>
+
+| The button | Before | Now, on our TV |
+|---|---|---|
+| **Xiaomi TV+** | One fixed app | Live TV in Droid Stream |
 
 ## What it does
 
@@ -53,9 +57,12 @@ choose **Allow restricted settings** on the app's page in Settings > Apps, or al
 
 ## Will it work on my TV?
 
-It installs on **any Android TV or Google TV with version 7.0 or later**, whatever the brand. It works when the button opens
-an app: Remote Mapper sees that app come to the front and opens yours. A button that only sends a signal to the TV and
-opens no app cannot be mapped.
+It installs on **any Android TV or Google TV with version 7.0 or later**, whatever the brand. The button decides:
+
+| What your button does | Will it work? |
+|---|---|
+| **It opens an app** | Yes. Remote Mapper sees that app come to the front and opens yours |
+| **It only sends a signal to the TV** and opens no app | No, that button cannot be mapped |
 
 We tested it on a Xiaomi TV X Pro 43 (2025) with Google TV 14. It also runs on a 1 GB Android TV emulator. On another TV, tell us the model and which button you mapped,
 in an [issue](https://github.com/1tordroid/Tordroid-Remote-Mapper/issues/new?title=Tested%20on%20%5Bbrand%20and%20model%5D) or on
