@@ -6,6 +6,7 @@ and keeps your buttons.
 
 ## 1.0.0-beta.9 (30 December 2026)
 
+**Better**
 - When a new version is ready, you choose Update now or Skip. After Skip, the same version is offered again after three
   days. Until then a button in Remote Mapper updates it whenever you like.
 - An update that could not be installed is put aside with a short message and tried again later.
