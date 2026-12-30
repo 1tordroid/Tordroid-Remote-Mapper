@@ -1,4 +1,5 @@
-<p align="center"><a href="https://tordroid.com/remote-mapper/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/w-button-dark.webp"><img src="docs/look/w-button-light.webp" width="100%" alt="The website of Tordroid Remote Mapper: a remote with one yellow button. That button you never use? Give it a better job. The Xiaomi TV+ button now opens Live TV in Droid Stream."></picture></a></p>
+<p align="center"><a href="https://tordroid.com/remote-mapper/"><img src="docs/look/overview.webp" width="100%" alt="Remote Mapper at a glance: a remote button opens the app you want, works with CleanYourTV, reads nothing on your screen, under 200 KB"></a></p>
+<p align="center"><sub>App names and logos in the picture belong to their owners.</sub></p>
 
 <p align="center">
   <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/btn-download-dark.webp"><img src="docs/look/btn-download-light.webp" width="165" alt="Download"></picture></a>
@@ -28,8 +29,7 @@ Look at your TV remote. There is a button on it for an app you never open. **Rem
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-after-dark.webp"><img src="docs/look/m-after-light.webp" width="400" alt="Now: the app you chose. The button opens Live TV in Droid Stream"></picture>
 </p>
 
-<p align="center"><img src="docs/look/overview.webp" width="100%" alt="Remote Mapper at a glance: a remote button opens the app you want, works with CleanYourTV, reads nothing on your screen, under 200 KB"></p>
-<p align="center"><sub>App names and logos in the picture belong to their owners.</sub></p>
+<p align="center"><a href="https://tordroid.com/remote-mapper/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/w-button-dark.webp"><img src="docs/look/w-button-light.webp" width="100%" alt="The website of Tordroid Remote Mapper: a remote with one yellow button. That button you never use? Give it a better job. The Xiaomi TV+ button now opens Live TV in Droid Stream."></picture></a></p>
 
 ## Install
 
