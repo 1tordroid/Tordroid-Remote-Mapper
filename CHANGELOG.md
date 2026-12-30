@@ -4,6 +4,13 @@ Newest first. Remote Mapper comes with the releases of
 [Tordroid CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV/releases); each update installs over the one before
 and keeps your buttons.
 
+## 1.0.0-beta.9 (30 December 2026)
+
+- When a new version is ready, you choose Update now or Skip. After Skip, the same version is offered again after three
+  days. Until then a button in Remote Mapper updates it whenever you like.
+- An update that could not be installed is put aside with a short message and tried again later.
+- Security and stability improvements.
+
 ## 1.0.0-beta.8 (28 December 2026)
 
 **Better**

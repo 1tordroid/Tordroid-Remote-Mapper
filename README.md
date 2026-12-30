@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><img src="https://tordroid.com/b/release-1.0.0--beta.8-7db7f0?style=flat&labelColor=14181f" alt="Release: 1.0.0-beta.8"></a>
+  <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><img src="https://tordroid.com/b/release-1.0.0--beta.9-7db7f0?style=flat&labelColor=14181f" alt="Release: 1.0.0-beta.9"></a>
   <img src="https://tordroid.com/b/Android%20TV%20%7C%20Google%20TV-7.0%2B-7db7f0?style=flat&labelColor=14181f" alt="Android TV and Google TV 7.0 or later">
-  <img src="https://tordroid.com/b/size-165%20KB-7db7f0?style=flat&labelColor=14181f" alt="Size: 165 KB">
+  <img src="https://tordroid.com/b/size-169%20KB-7db7f0?style=flat&labelColor=14181f" alt="Size: 169 KB">
   <a href="https://github.com/1tordroid/Tordroid-CleanYourTV/releases"><img src="https://tordroid.com/badge/remote-mapper.svg" alt="Downloads till date"></a>
 </p>
 
@@ -35,7 +35,7 @@ Look at your TV remote. There is a button on it for an app you never open. **Rem
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-set-dark.webp"><img align="right" width="400" src="docs/look/m-set-light.webp" alt="One line per button: the real settings screen on a TV"></picture>
 
-1. **Get** the APK from the [latest release](https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest). It is about 165 KB.
+1. **Get** the APK from the [latest release](https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest). It is about 169 KB.
 2. **Install** it on the TV and switch on **Remote Mapper** in the TV's Accessibility settings.
 3. **Add a line:** this button, that app.
 
@@ -55,7 +55,7 @@ choose **Allow restricted settings** on the app's page in Settings > Apps, or al
 
 - Map a remote button's app to **any installed app**, or to a **section** of an app that offers one. Example: Xiaomi TV+ button opens Droid Stream's Live TV.
 - **Empty by default**, a fresh install changes nothing until you add a mapping.
-- It looks for a new version about once a day. From beta.5 on, a page then says what is new, once nothing plays, and you press Update now or Tomorrow.
+- It looks for a new version about once a day. From beta.5 on, a page then says what is new, once nothing plays, and you press Update now or Skip. After Skip it asks again after three days.
 - No key filter, so holding a key (like volume) still repeats.
 - It watches only the apps you map, reads nothing on screen, and keeps mappings through updates (with export/import for backup).
 - Optional, for your own TV: turn wireless debugging back on after a restart, only on your home Wi-Fi. The switch shows once you allow it from a computer:
