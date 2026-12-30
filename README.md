@@ -28,6 +28,9 @@ Look at your TV remote. There is a button on it for an app you never open. **Rem
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-after-dark.webp"><img src="docs/look/m-after-light.webp" width="400" alt="Now: the app you chose. The button opens Live TV in Droid Stream"></picture>
 </p>
 
+<p align="center"><img src="docs/look/overview.webp" width="100%" alt="Remote Mapper at a glance: a remote button opens the app you want, works with CleanYourTV, reads nothing on your screen, under 200 KB"></p>
+<p align="center"><sub>App names and logos in the picture belong to their owners.</sub></p>
+
 ## Install
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/look/m-set-dark.webp"><img align="right" width="400" src="docs/look/m-set-light.webp" alt="One line per button: the real settings screen on a TV"></picture>
