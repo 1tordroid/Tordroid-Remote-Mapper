@@ -77,7 +77,7 @@ It installs on **any Android TV or Google TV with version 7.0 or later**, whatev
 | What your button does | Will it work? |
 |---|---|
 | **It opens an app** | Yes. Remote Mapper sees that app come to the front and opens yours |
-| **It only sends a signal to the TV** and opens no app | Maybe. Turn on "Buttons that open no app" and add it. Experimental. Tried with the real remote of a Xiaomi TV X Pro 43 (2025): the TV+ button opens Droid Stream's Live TV directly. Which buttons can be added depends on the TV. |
+| **It only sends a signal to the TV** and opens no app | Maybe. Turn on "Buttons that open no app" and add it. Experimental. Which buttons can be added depends on the TV. For a button that opens an app, use "Add: a button that opens an app" instead; its own app can show for a moment first. |
 
 We tested it on a Xiaomi TV X Pro 43 (2025) with Google TV 14. It also runs on a 1 GB Android TV emulator. On another TV, tell us the model and which button you mapped,
 in an [issue](https://github.com/1tordroid/Tordroid-Remote-Mapper/issues/new?title=Tested%20on%20%5Bbrand%20and%20model%5D) or on
