@@ -81,7 +81,7 @@ Telegram.
 
 ## Part of the Tordroid family
 
-- **[Tordroid CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV)**, a clean, ad-free Android TV home screen, built on [CleanYourTV](https://github.com/Gathin23/cleanyourtv) by Gathin (65k+ stars), with thanks, and featured in its official [showcase](https://github.com/Gathin23/cleanyourtv/blob/main/SHOWCASE.md#added-features). *Gathin opened the door. We furnished the home.* Remote Mapper is a separate Tordroid app that works beside it, and CleanYourTV's rocket never closes it.
+- **[Tordroid CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV)**, a clean Android TV home screen, built on [CleanYourTV](https://github.com/Gathin23/cleanyourtv) by Gathin (65k+ stars), with thanks, and featured in its official [showcase](https://github.com/Gathin23/cleanyourtv/blob/main/SHOWCASE.md#added-features). *Gathin opened the door. We furnished the home.* Remote Mapper is a separate Tordroid app that works beside it, and CleanYourTV's rocket never closes it.
 - **[Droid Stream](https://github.com/1tordroid/Droid-Stream-Releases)**, the Tordroid streaming app (Live TV and more).
 - More at **[tordroid.com](https://tordroid.com)**.
 
