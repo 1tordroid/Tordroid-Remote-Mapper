@@ -4,6 +4,17 @@ Newest first. Remote Mapper comes with the releases of
 [Tordroid CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV/releases); each update installs over the one before
 and keeps your buttons.
 
+## 1.0.0-beta.11 (31 December 2026)
+
+**New**
+- Add a button on the TV itself: name the app the button opens, then choose what should open instead.
+- More to open: a TV settings page (Network, Picture, Sound) or an HDMI input, next to apps and sections.
+- Test a button: press it and the page says what it would open, without opening anything.
+- Buttons that open no app, such as the colour buttons, can get a job too. This is optional and off until you turn it
+  on. While it is on, Android passes every button press to Remote Mapper, also from a keyboard: it acts only on the
+  buttons you add, lets all others through, and saves or sends none of them. Home, Back, OK, the arrows, power and volume
+  can never be added. Experimental: a button you added does one thing per press and does not repeat while held.
+
 ## 1.0.0-beta.10 (31 December 2026)
 
 **Better**

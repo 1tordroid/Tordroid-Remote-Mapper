@@ -1,4 +1,4 @@
-<p align="center"><a href="https://tordroid.com/remote-mapper/"><img src="docs/look/overview.webp" width="100%" alt="Remote Mapper at a glance: a remote button opens the app you want, works with CleanYourTV, reads nothing on your screen, under 200 KB"></a></p>
+<p align="center"><a href="https://tordroid.com/remote-mapper/"><img src="docs/look/overview.webp" width="100%" alt="Remote Mapper at a glance: a remote button opens the app you want, works with CleanYourTV, try a button before you use it, under 200 KB"></a></p>
 <p align="center"><sub>App names and logos in the picture belong to their owners.</sub></p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><img src="https://tordroid.com/b/release-1.0.0--beta.10-7db7f0?style=flat&labelColor=14181f" alt="Release: 1.0.0-beta.10"></a>
+  <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><img src="https://tordroid.com/b/release-1.0.0--beta.11-7db7f0?style=flat&labelColor=14181f" alt="Release: 1.0.0-beta.11"></a>
   <img src="https://tordroid.com/b/Android%20TV%20%7C%20Google%20TV-7.0%2B-7db7f0?style=flat&labelColor=14181f" alt="Android TV and Google TV 7.0 or later">
   <img src="https://tordroid.com/b/size-169%20KB-7db7f0?style=flat&labelColor=14181f" alt="Size: 169 KB">
   <a href="https://github.com/1tordroid/Tordroid-CleanYourTV/releases"><img src="https://tordroid.com/badge/remote-mapper.svg" alt="Downloads till date"></a>
@@ -37,7 +37,7 @@ Look at your TV remote. There is a button on it for an app you never open. **Rem
 
 1. **Get** the APK from the [latest release](https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest). It is about 169 KB.
 2. **Install** it on the TV and switch on **Remote Mapper** in the TV's Accessibility settings.
-3. **Add a line:** this button, that app.
+3. **Add a line:** open Remote Mapper, press **Add**, and choose what the button should open.
 
 That is all. Nothing changes until you add a line, and your lines stay through updates.
 
@@ -51,12 +51,16 @@ sends nothing. If the TV says "Restricted setting", which Android 13 and later c
 choose **Allow restricted settings** on the app's page in Settings > Apps, or allow it from a computer:
 `adb shell cmd appops set com.tordroid.remotemapper ACCESS_RESTRICTED_SETTINGS allow`.
 
+**"Buttons that open no app"** is a second switch, inside Remote Mapper, and it is off at first. While this is on, Android passes every button press to Remote Mapper, also from a keyboard. It acts only on the buttons you add, lets all others through, and saves or sends none of them.
+
 ## What it does
 
 - Map a remote button's app to **any installed app**, or to a **section** of an app that offers one. Example: Xiaomi TV+ button opens Droid Stream's Live TV.
 - **Empty by default**, a fresh install changes nothing until you add a mapping.
 - It looks for a new version about once a day. From beta.5 on, a page then says what is new, once nothing plays, and you press Update now or Skip. After Skip it asks again after three days.
-- No key filter, so holding a key (like volume) still repeats.
+- **Add a button** on the TV: name the app the button opens, then choose what should open instead: an app, a section, a TV settings page (Network, Picture, Sound) or an HDMI input.
+- **Test a button**: press it and the page says what it would open, without opening anything.
+- **Buttons that open no app** (colour buttons, for example), optional and off until you turn it on. While this is on, Android passes every button press to Remote Mapper, also from a keyboard. It acts only on the buttons you add, lets all others through, and saves or sends none of them. Home, Back, OK, the arrows, power and volume can never be added. Experimental: a button you added does one thing per press and does not repeat while held.
 - It watches only the apps you map, reads nothing on screen, and keeps mappings through updates (with export/import for backup).
 - Optional, for your own TV: turn wireless debugging back on after a restart, only on your home Wi-Fi. The switch shows once you allow it from a computer:
 
@@ -73,7 +77,7 @@ It installs on **any Android TV or Google TV with version 7.0 or later**, whatev
 | What your button does | Will it work? |
 |---|---|
 | **It opens an app** | Yes. Remote Mapper sees that app come to the front and opens yours |
-| **It only sends a signal to the TV** and opens no app | No, that button cannot be mapped |
+| **It only sends a signal to the TV** and opens no app | Maybe. Turn on "Buttons that open no app" and add it. Experimental, and not tried with a real remote yet |
 
 We tested it on a Xiaomi TV X Pro 43 (2025) with Google TV 14. It also runs on a 1 GB Android TV emulator. On another TV, tell us the model and which button you mapped,
 in an [issue](https://github.com/1tordroid/Tordroid-Remote-Mapper/issues/new?title=Tested%20on%20%5Bbrand%20and%20model%5D) or on
