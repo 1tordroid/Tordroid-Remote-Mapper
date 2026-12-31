@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><img src="https://tordroid.com/b/release-1.0.0--beta.11-7db7f0?style=flat&labelColor=14181f" alt="Release: 1.0.0-beta.11"></a>
+  <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><img src="https://tordroid.com/b/release-1.0.0--beta.12-7db7f0?style=flat&labelColor=14181f" alt="Release: 1.0.0-beta.12"></a>
   <img src="https://tordroid.com/b/Android%20TV%20%7C%20Google%20TV-7.0%2B-7db7f0?style=flat&labelColor=14181f" alt="Android TV and Google TV 7.0 or later">
   <img src="https://tordroid.com/b/size-169%20KB-7db7f0?style=flat&labelColor=14181f" alt="Size: 169 KB">
   <a href="https://github.com/1tordroid/Tordroid-CleanYourTV/releases"><img src="https://tordroid.com/badge/remote-mapper.svg" alt="Downloads till date"></a>
@@ -56,11 +56,12 @@ choose **Allow restricted settings** on the app's page in Settings > Apps, or al
 ## What it does
 
 - Map a remote button's app to **any installed app**, or to a **section** of an app that offers one. Example: Xiaomi TV+ button opens Droid Stream's Live TV.
+- After each TV start, Remote Mapper looks whether the TV switched its helper off. It puts it back only if it was on before and you gave it the permission to do so.
 - **Empty by default**, a fresh install changes nothing until you add a mapping.
 - It looks for a new version about once a day. From beta.5 on, a page then says what is new, once nothing plays, and you press Update now or Skip. After Skip it asks again after three days.
 - **Add a button** on the TV: name the app the button opens, then choose what should open instead: an app, a section, a TV settings page (Network, Picture, Sound) or an HDMI input.
 - **Test a button**: press it and the page says what it would open, without opening anything.
-- **Buttons that open no app** (colour buttons, for example), optional and off until you turn it on. While this is on, Android passes every button press to Remote Mapper, also from a keyboard. It acts only on the buttons you add, lets all others through, and saves or sends none of them. Home, Back, OK, the arrows, power and volume can never be added. Experimental: a button you added does one thing per press and does not repeat while held.
+- **Buttons that open no app** (colour buttons, for example), optional and off until you turn it on. While this is on, Android passes every button press to Remote Mapper, also from a keyboard. It acts only on the buttons you add, lets all others through, and saves or sends none of them. Home, Back, OK, the arrows, power and volume can never be added. Experimental: a button you added does one thing per press and does not repeat while held. The first volume press moves one step, then holding slides for 4 seconds. During those 4 seconds a button you added does its original job. On a busy TV a button may still open its own app first.
 - It watches only the apps you map, reads nothing on screen, and keeps mappings through updates (with export/import for backup).
 - Optional, for your own TV: turn wireless debugging back on after a restart, only on your home Wi-Fi. The switch shows once you allow it from a computer:
 
