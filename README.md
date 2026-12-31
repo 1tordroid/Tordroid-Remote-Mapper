@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><img src="https://tordroid.com/b/release-1.0.0--beta.9-7db7f0?style=flat&labelColor=14181f" alt="Release: 1.0.0-beta.9"></a>
+  <a href="https://github.com/1tordroid/Tordroid-Remote-Mapper/releases/latest"><img src="https://tordroid.com/b/release-1.0.0--beta.10-7db7f0?style=flat&labelColor=14181f" alt="Release: 1.0.0-beta.10"></a>
   <img src="https://tordroid.com/b/Android%20TV%20%7C%20Google%20TV-7.0%2B-7db7f0?style=flat&labelColor=14181f" alt="Android TV and Google TV 7.0 or later">
   <img src="https://tordroid.com/b/size-169%20KB-7db7f0?style=flat&labelColor=14181f" alt="Size: 169 KB">
   <a href="https://github.com/1tordroid/Tordroid-CleanYourTV/releases"><img src="https://tordroid.com/badge/remote-mapper.svg" alt="Downloads till date"></a>
