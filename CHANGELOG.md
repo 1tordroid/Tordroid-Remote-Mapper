@@ -4,6 +4,18 @@ Newest first. Remote Mapper comes with the releases of
 [Tordroid CleanYourTV](https://github.com/1tordroid/Tordroid-CleanYourTV/releases); each update installs over the one before
 and keeps your buttons.
 
+## 1.0.0-beta.12 (31 December 2026)
+
+**Better**
+- The button you are on is now light with dark words, so you can see it from the sofa.
+- A button that opens an app switches to your choice a little sooner.
+- On Xiaomi TVs, the TV+ button is shown by its name when you add it.
+- With "Buttons that open no app" on, holding the volume button moved one step only. Now the first press moves one step
+  and holding slides after that.
+- After a TV update or a restart, Remote Mapper looks whether the TV switched its helper off and puts it back, where you
+  gave it the permission to do so.
+- An About part at the end of the page, with links to Tordroid on GitHub and to tordroid.com.
+
 ## 1.0.0-beta.11 (31 December 2026)
 
 **New**
