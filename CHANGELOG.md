@@ -18,6 +18,7 @@ and keeps your buttons.
   days. Until then a button in Remote Mapper updates it whenever you like.
 
 **Better**
+- An update that could not be installed is put aside with a short message and tried again later.
 - Security and stability improvements.
 
 ## 1.0.0-beta.8 (28 December 2026)
